@@ -5,3 +5,5 @@
 # https://translate.discourse.org/
 
 sv:
+  theme_metadata:
+    description: "Lägg till en knapp för att snabbt växla tema i sidofältet"
